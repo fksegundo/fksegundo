@@ -1,39 +1,58 @@
-# 👋 Hi, I'm Filon
+# Hi, I'm Filon
 
-Backend Engineer @ Stone
-Focused on **.NET, distributed systems and data-intensive applications**
+**Software Engineer @ Stone** — building high-throughput backend systems, data access layers, and performance-critical applications with **.NET**, **Rust**, and cloud-native data platforms.
 
-**Focused on performance, scalability and cost-efficiency in data systems**
+---
 
-## 🧠 About me
+### About
 
-* Software Engineer with **7+ years of experience** building scalable and high-performance systems 
-* Strong background in **.NET (since 2018)**, cloud-native architectures and data platforms 
-* Currently working on **data access layer optimization** for high-throughput financial systems
-* Interested in **data infrastructure, storage engines and distributed systems**
+- **8+ years** building scalable, high-performance systems (working with **.NET since 2018**)
+- Currently working on **data access layer optimization** for high-volume **financial reporting**, focused on throughput, latency, and cost-efficiency
+- Strong interest in **storage engines, query federation, low-latency systems, and distributed architectures**
 
-## ⚙️ Tech
+---
 
-* **Main:** .NET / C#
-* **Also:** Go, Python, Rust, Java
-* Cloud: AWS, GCP, Azure
-* Data: Elasticsearch, DuckDB, Athena, ClickHouse
-* Architecture: Microservices, APIs, data pipelines
+### Core Stack
 
-## 🚧 What I'm doing
+- **Primary:** C# / .NET (Native AOT, ASP.NET Core, high-throughput APIs)
+- **Also working with:** Rust, Go, Python, Java, TypeScript
+- **Data & Search:** Elasticsearch, DuckDB, Amazon Athena, ClickHouse, Delta Lake
+- **Cloud & Infra:** AWS, GCP, Azure, Docker, Microservices & Data Pipelines
 
-* Improving performance and cost-efficiency in data systems
-* Building experiments in Rust to better understand low-level systems
+---
 
-## 📂 Public projects
+### Selected Public Work
 
-Most of my professional work is in private repositories,
-but here you'll find experiments focused on:
+Most of my day-to-day work lives in private repositories. Publicly, I build performance experiments, developer tools, and open-source apps:
 
-* Data systems
-* Storage and query engines
-* Distributed systems concepts
+#### Data & DevTools
 
-## 📫 Contact
+| Project | Stack | Description |
+| --- | --- | --- |
+| [**zerohook**](https://github.com/fksegundo/zerohook) | TypeScript, WebSocket, Docker | Zero-storage, real-time webhook inspector — self-hosted or serverless |
+| [**delta-column-mapping-lab**](https://github.com/fksegundo/delta-column-mapping-lab) | Rust | Lab exploring Delta Lake (`delta-rs`) column mapping and schema evolution internals |
+| [**Hangfire.Dashboard.JobSearch**](https://github.com/fksegundo/Hangfire.Dashboard.JobSearch) | C# / .NET | Extension adding job search capabilities to the Hangfire Dashboard |
 
-* LinkedIn: https://www.linkedin.com/in/filonsegundo/
+#### Rinha de Backend 2026
+
+Submissions and tooling for [**Rinha de Backend**](https://rinhadebackend.com.br/), a Brazilian backend engineering challenge focused on high throughput and low latency under strict CPU/memory limits (2026 edition: vector-based fraud detection).
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| [**rinha-dotnet**](https://github.com/fksegundo/rinha-dotnet) | C# / .NET Native AOT, Rust | Exact kNN fraud scoring over 3M vectors (AVX2, `mlock`, Unix socket FD passing LB) |
+| [**rinha-rust-tree**](https://github.com/fksegundo/rinha-rust-tree) | Rust | Spatial-tree fraud scoring engine built for the same challenge |
+| [**rinha-benchmark**](https://github.com/fksegundo/rinha-benchmark) | C | Custom benchmark tool built to stress-test the 2026 submissions |
+
+#### Luma Suite *(Open-Source Media Apps)*
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| [**LumaAudio**](https://github.com/fksegundo/LumaAudio) | Flutter / Dart | Independent cross-platform offline music player (Android, iOS, Linux, Windows) — [site](https://fksegundo.github.io/LumaAudio/) |
+| [**LumaPlay**](https://github.com/fksegundo/LumaPlay) | Kotlin, Jetpack Compose, Media3 | Native Xtream Codes media player for Android Phone, Tablet, Android TV & Projectors |
+| [**LumaPlay-TV**](https://github.com/fksegundo/LumaPlay-TV) | JavaScript, Cloudflare Workers, Docker | Lightweight self-hosted Xtream Codes web player for Smart TVs (Hisense VIDAA OS) |
+
+---
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/filonsegundo/)
