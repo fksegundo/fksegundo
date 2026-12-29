@@ -33,6 +33,13 @@ Most of my day-to-day work lives in private repositories. Publicly, I build perf
 | [**delta-column-mapping-lab**](https://github.com/fksegundo/delta-column-mapping-lab) | Rust | Lab exploring Delta Lake (`delta-rs`) column mapping and schema evolution internals |
 | [**Hangfire.Dashboard.JobSearch**](https://github.com/fksegundo/Hangfire.Dashboard.JobSearch) | C# / .NET | Extension adding job search capabilities to the Hangfire Dashboard |
 
+#### Pulso *(Rust WhatsApp Ecosystem)*
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| [**pulso**](https://github.com/fksegundo/pulso) | Rust, Slint | Native Linux WhatsApp desktop client (zero Electron) + CLI — [site](https://fksegundo.github.io/pulso/) |
+| [**pulso-api**](https://github.com/fksegundo/pulso-api) | Rust, Axum | Multi-account WhatsApp HTTP API built on `pulso` — OAuth2, scoped API keys, webhooks, SSE, OpenAPI 3.1 — [site](https://fksegundo.github.io/pulso-api/) |
+
 #### Rinha de Backend 2026
 
 Submissions and tooling for [**Rinha de Backend**](https://rinhadebackend.com.br/), a Brazilian backend engineering challenge focused on high throughput and low latency under strict CPU/memory limits (2026 edition: vector-based fraud detection).
