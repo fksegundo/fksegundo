@@ -29,6 +29,7 @@ Most of my day-to-day work lives in private repositories. Publicly, I build perf
 
 | Project | Stack | Description |
 | --- | --- | --- |
+| [**openofx**](https://github.com/fksegundo/openofx) | C# / .NET 10, Blazor | Privacy-first, in-memory converter, viewer & editor for bank statements and credit card bills (PDF, OFX, CSV, XLSX) with OCR fallback — [app](https://openofx.filonsegundo.com/) · [API docs](https://openofx.filonsegundo.com/api/docs/) |
 | [**zerohook**](https://github.com/fksegundo/zerohook) | TypeScript, WebSocket, Docker | Zero-storage, real-time webhook inspector — self-hosted or serverless |
 | [**delta-column-mapping-lab**](https://github.com/fksegundo/delta-column-mapping-lab) | Rust | Lab exploring Delta Lake (`delta-rs`) column mapping and schema evolution internals |
 | [**Hangfire.Dashboard.JobSearch**](https://github.com/fksegundo/Hangfire.Dashboard.JobSearch) | C# / .NET | Extension adding job search capabilities to the Hangfire Dashboard |
